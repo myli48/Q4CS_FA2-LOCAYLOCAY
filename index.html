@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PRE-ORDER SYSTEM</title>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>PRE-ORDER SYSTEM</h1>
+    <!-- number one -->
+    <form action="index.html" method="get" onsubmit="printReceipt(); return false;">
+    <!-- A -->
+        <label for="fname">Full name:</label>
+        <input type="text" id="fname" name="fname"><br>
+    <!-- B -->
+        <label for="GndS">Grade & Section:</label>
+        <input type="text" id="GndS" name="GndS"><br>
+        <br>
+    <!-- C -->  
+        <label for="order">Choose your food:</label>
+            <select name="order" id="order">
+            <option value="Chicken">Chicken meal</option>
+            <option value="Pork">Pork meal</option>
+            <option value="Beef">Beef meal</option>
+            </select>
+            <br>
+    <!-- D -->
+        <label for="quantity">Quantity (between 1 and 5):</label>
+        <input type="number" id="quantity" name="quantity" min="1" max="5">
+        <br><br>
+    <!-- E -->
+        <label for="type">Customer Type:</label>
+            <select name="type" id="type">
+            <option value="Student">Student</option>
+            <option value="Worker">Faculty/Staff</option>
+            </select>
+            <br>
+    <input type="submit" value="Place order">   
+    </form>
+    
+    <div id="receipt" style="display: none;">
+        <h2>Receipt</h2>
+        <p>Name: <span id="receipt-name"></span></p>
+        <p>Grade & Section: <span id="receipt-grade"></span></p>
+        <p>Order: <span id="receipt-order"></span></p>
+        <p>Quantity: <span id="receipt-quantity"></span></p>
+        <p>Subtotal: PHP <span id="receipt-subtotal"></span></p>
+        <p>Discount: PHP <span id="receipt-discount"></span></p>
+        <p>Total: PHP <span id="receipt-total"></span></p>
+    </div>
+
+</body>
+</html>
